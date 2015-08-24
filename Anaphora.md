@@ -11,11 +11,11 @@ We have chosen not to specify anaphoric references in any other constructions. T
 The treebank analysis of relative clauses that contain a relative pronoun is a simplification of the analysis in Discontinuous Grammar. The main difference is that in DG, there is no direct "ref" dependency between the relative pronoun and the relativized noun. Instead, there is a filler licensed by the relative verb that acts as the complement of the relative pronoun, in analogy with the analysis of relative clauses without a relative pronoun. This is shown in the examples below:
 
 
-&nbsp;&nbsp; ![rel-01dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-01dg.png) 
-&nbsp;&nbsp; ![rel-05dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-05dg.png) 
-&nbsp;&nbsp; ![rel-08dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-08dg.png) 
-&nbsp;&nbsp; ![rel-09dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09dg.png) 
-&nbsp;&nbsp; ![rel-19.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-19.png)
+![rel-01dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-01dg.png) &nbsp;&nbsp; 
+![rel-05dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-05dg.png) &nbsp;&nbsp; 
+![rel-08dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-08dg.png) &nbsp;&nbsp; 
+![rel-09dg.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09dg.png) &nbsp;&nbsp; 
+![rel-19.png]https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-19.png) &nbsp;&nbsp; 
 
 
 #### See also ####
