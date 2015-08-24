@@ -2,7 +2,11 @@
 
 In the treebank, an anaphoric reference between a pronoun and its antecedents can be indicated by a dependency that goes from the antecedent to the anaphoric element, labeled with "ref"; the dependency is usually drawn below the words. Anaphoric reference is currently only specified for purely syntactically determined anaphoric references, such as relative pronouns or wh-pronouns that refer to a relativized dependent within a relative clause. A few examples are shown below:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png)
+![rel-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-01.png)
+
+![rel-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-05.png)
+
+![rel-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09.png)
 
 We have chosen not to specify anaphoric references in any other constructions. There are four reasons for this: (1) it would be too time-consuming to specify antecedents for all pronouns and definite noun phrases; (2) there are usually many possible antecedents for each pronoun, which leads to structural ambiguity, and human annotators often have difficulties agreeing on what is the "right" antecedent; (3) it is not clear that general anaphoric reference is a syntactic phenomenon -- for example, pronouns may refer to objects in the physical context that have not been introduced into the linguistic discourse, so perhaps anaphoric resolution is part of a general semantic reasoning process that involves both linguistic and non-linguistic information; (4) the specification of anaphoric references requires a theory of semantics, pragmatics and anaphoric reference, and we currently don't have such a theory.
 
@@ -12,4 +16,3 @@ The treebank analysis of relative clauses that contain a relative pronoun is a s
 
 
 #### See also ####
-
