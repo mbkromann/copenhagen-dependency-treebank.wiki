@@ -2,25 +2,32 @@
 
 In raising and subject control structures, the infinitive shares the subject of the raising/control verb via a subject filler:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/raising-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/raising-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-3.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-3.png)
+
+&nbsp;&nbsp; ![raising-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/raising-01.png) 
+&nbsp;&nbsp; ![control-3.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-3.png)
 
 In object control structures, the subject filler for the infinitive is the direct object of the control verb:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-4.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-4.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-5.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-5.png)
+
+&nbsp;&nbsp; ![control-4.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-4.png) 
+&nbsp;&nbsp; ![control-5.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-5.png)
 
 Note that some control verbs take a bare infinitival complement (without "at"):
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-1.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-1.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-2.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-2.png)
+
+&nbsp;&nbsp; ![control-1.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-1.png) 
+&nbsp;&nbsp; ![control-2.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-2.png)
 
 For a good analysis of raising and control, see Hudson's Internet Encyclopedia.
 
 Control verbs may produce both object fillers as well as subject fillers. Here is an example of a direct object filler:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine18.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine18.png)
+
+&nbsp;&nbsp; ![stine18.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine18.png)
 
 The motivation for including the subject fillers for verbal complements is to indicate that they necessarily have the same subject (semantically speaking) as their governor.
 
-Is the analysis of "jeg anser ham for at være pålidelig" compatible with the analysis suggested for ["jeg anser ham for pålidelig"](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/#prep-pred)?
+Is the analysis of "jeg anser ham for at være pålidelig" compatible with the analysis suggested for ["jeg anser ham for pålidelig"](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/#prep-pred)?
 
 Below is a list of the control verbs for which we have consequently added a subject filler dependency:
 

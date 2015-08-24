@@ -10,7 +10,9 @@
   * **lige** bag skolen
   * **tværs** over gaden
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-20.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-20.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-07.png)
+
+&nbsp;&nbsp; ![prep-20.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-20.png) 
+&nbsp;&nbsp; ![prep-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-07.png)
 
 
 #### See also ####

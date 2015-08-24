@@ -15,7 +15,8 @@ All noun phrases allow a modifier to attach to them:
 
 By convention, we always attach the modifying phrase to the head of the noun phrase:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine16.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine16.png)
+
+&nbsp;&nbsp; ![stine16.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine16.png)
 
 #### Modp ####
 

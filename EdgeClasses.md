@@ -60,7 +60,8 @@ The following edges are not used in the tagging, but are reserved for future ann
 
 The edges used in the treebank are ordered in a type hiearchy:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/edges.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/edges.png)
+
+&nbsp;&nbsp; ![edges.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/edges.png)
 
 Complements are subdivided into the following types:
 

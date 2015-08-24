@@ -7,7 +7,8 @@ We use "iobj" for indirect objects of ditransitive verbs.
   * Jeg købte **mig** en ny cykel.
   * Han er **mig** noget langsom.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-03.png)
+
+&nbsp;&nbsp; ![val-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-03.png)
 
 Note that when this argument is expressed with a preposition ("Han viste den til hende") it is tagged as a prepositional object, and not as an indirect object.
 

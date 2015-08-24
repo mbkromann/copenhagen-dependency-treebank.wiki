@@ -28,7 +28,7 @@ The quality of a treebank depends mostly on the quality of the underlying syntac
 
 There is currently no generally accepted standard on how to create a treebank. Some treebanks, like the Penn treebank, are based on phrase structure; other treebanks, like the Prague treebank, are based on dependency structure. In many computational applications (eg, training of statistical parsers), it is important to be able to read off argument and valency structure from the treebank, ie, these applications require a lexical view where the lexical properties of the words can be deduced directly from the treebank analyses. Phrase structure trees do not directly reflect argument or valency structure (eg, in long-distance dependencies, valents can be arbitrarily far from their governors), whereas dependency trees encode argument and valency structure directly, although most phrase-structure based theories assume a level of analysis that roughly corresponds to a dependency graph (D-structure in GB, valency structure in HPSG, f-structure in LFG, the parse tree in TAG). Consequently, Owen Rambow (personal communication) has strongly recommended that treebanks should be based on dependency structure rather than phrase structure, and we intend to follow his recommendation.
 
-Our thoughts on these issues are described in more detail in the following [abstract for the Swedish Treebank Symposium](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/files/stb-2002.pdf) at Växjö University, November 2002.
+Our thoughts on these issues are described in more detail in the following [abstract for the Swedish Treebank Symposium](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/files/stb-2002.pdf) at Växjö University, November 2002.
 
 The treebank is therefore based on Discontinuous Grammar (DG), a computationally oriented syntax formalism created by M.T. Kromann, based on dependency theory. DG combines ideas from many different syntax formalisms: GB, GPSG/HPSG, LFG, TAG, Word Grammar, and classical dependency theory.
 
@@ -38,7 +38,7 @@ In our analyses of linguistic phenomena in Danish, we try to state references fr
 
 Some of our sources deserve special mention. We have been inspired by the work of the dependency grammarians Gerhard Helbig and Richard Hudson, by the great tradition of Danish linguists like Otto Jespersen and Paul Diderichsen, by the great body of highly informed analyses in formal syntactic theories like GB, HPSG, LFG, TAG, and by the many insights from functional theories. We also wish to thank the following linguists, who in both large and small ways helped us with advice, encouragement, and linguistic ideas: Niels Davidsen-Nielsen, Per Anker Jensen, Alex Klinge, Barbara Partee, Geoff Pullum, Owen Rambow, Carl Vikner, Sten Vikner.
 
-More specific references can be found in our list of [references](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/refs.html). The document revision history can be browsed in the following [CVS tree](http://cvs.sf.net/cgi-bin/viewcvs.cgi/disgram/tagging/danish/).
+More specific references can be found in our list of [references](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/refs.html). The document revision history can be browsed in the following [CVS tree](http://cvs.sf.net/cgi-bin/viewcvs.cgi/disgram/tagging/danish/).
 
 ### Colors ###
 
@@ -91,10 +91,10 @@ Here are some links to other relevant theories and resources:
 
 The Danish Dependency Treebank currently consists of 474 Parole texts, consisting of 5.540 sentences, 100.200 words, or 34.4% of the morphosyntactically annotated part of the Danish Parole corpus. The treebank is distributed under the GNU Public License, an open-source license. The treebank is encoded both in in [DTAG format](http://www.id.cbs.dk/~mtk/dtag) and in [TIGER-XML](http://www.ims.uni-stuttgart.de/projekte/TIGER/TIGERSearch/doc/html/TigerXML.html). You can download the treebank compressed with either "zip" (Windows) or "tar" and "gzip" (UNIX) by clicking on the appropriate link below.
 
-  * [Danish Dependency Treebank version 1.0 (zip compression)](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/files/ddt-1.0.zip) (6,876 kB)
-  * [Danish Dependency Treebank version 1.0 (tar.gz compression)](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/files/ddt-1.0.tgz) (4,639 kB)
+  * [Danish Dependency Treebank version 1.0 (zip compression)](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/files/ddt-1.0.zip) (6,876 kB)
+  * [Danish Dependency Treebank version 1.0 (tar.gz compression)](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/files/ddt-1.0.tgz) (4,639 kB)
 
-The included [README file](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/files/README.html) describes how to install and use the treebank. You can also view a graphical visualization of the [first 18 texts](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/files/parole00-0.8.pdf) (233 kB) or [all 474 texts](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/files/parole-0.8.pdf) (5,681 kB). Alternatively, you can download the Danish Dependency Treebank from [Society for Danish Language and Literature](http://korpus.dsl.dk/e-resurser). If you have any questions about the treebank, please contact [mtk@id.cbs.dk](mailto:mtk@id.cbs.dk).
+The included [README file](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/files/README.html) describes how to install and use the treebank. You can also view a graphical visualization of the [first 18 texts](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/files/parole00-0.8.pdf) (233 kB) or [all 474 texts](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/files/parole-0.8.pdf) (5,681 kB). Alternatively, you can download the Danish Dependency Treebank from [Society for Danish Language and Literature](http://korpus.dsl.dk/e-resurser). If you have any questions about the treebank, please contact [mtk@id.cbs.dk](mailto:mtk@id.cbs.dk).
 
 
 #### See also ####

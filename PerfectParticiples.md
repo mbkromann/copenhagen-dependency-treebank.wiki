@@ -4,15 +4,22 @@ In **perfect participles**, there is no primary subject dependency, but all othe
 
 When the perfect participle acts as a predicative or as a modifier to a noun or a verb, there is no filler (semantically, the missing subject is retrieved from the modified noun, or from the subject or direct object of the modified verb).
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-09.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-05.png)
+
+&nbsp;&nbsp; ![perf-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-09.png) 
+&nbsp;&nbsp; ![perf-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-05.png)
 
 When the participle acts as a verbal object (eg, of the auxiliaries "være" ("be"), "have" ("have"), and "blive" ("become")), a subject filler is used to pass on the subject argument to the possibly passivized perfect participle.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-07.png)
+
+&nbsp;&nbsp; ![perf-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-04.png) 
+&nbsp;&nbsp; ![perf-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-03.png) 
+&nbsp;&nbsp; ![perf-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-07.png)
 
 When acting as modifiers of verbs, perfect participles should be analyzed as subject-oriented (mods) or direct object-oriented (modo) modifiers, if possible.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-06.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-06.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/perf-08.png)
+
+&nbsp;&nbsp; ![perf-06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-06.png) 
+&nbsp;&nbsp; ![perf-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/perf-08.png)
 
 Perfect participles have an active form and possibly one or more passive forms. Verbs can be categorized with respect to whether the active or passive form of the participle is selected when the participle acts as verbal complement to the verbs "have", "være", and "blive", or when it acts as modifier. This is illustrated by the following table:
 

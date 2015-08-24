@@ -13,9 +13,11 @@
 Perhaps these are not special after all, and should instead be covered in a general section on the external syntax of prepositional phrases?
 
   * As pobj for a verb: De meldte sig ind **i partiet**.
-> ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-41.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-41.png)
+> 
+&nbsp;&nbsp; ![prep-41.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-41.png)
   * As pobj for adjective: Der er noget forkert **i at snyde**.
-> ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-40.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-40.png)
+> 
+&nbsp;&nbsp; ![prep-40.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-40.png)
   * De kørte **rundt i landet**.
 
 This example presents several difficult, and partly interrelated, analytical choices:
@@ -26,16 +28,19 @@ This example presents several difficult, and partly interrelated, analytical cho
 
   * Fixed expressions
     * i stedet for, i løbet af:
-> > ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-23.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-23.png)
+> > 
+&nbsp;&nbsp; ![prep-23.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-23.png)
   * Particle constructions
     * smække døren i, stemme i, hælde løgene i, sætte neglene i, proppen sidder i
-> > ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-42.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-42.png)
+> > 
+&nbsp;&nbsp; ![prep-42.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-42.png)
   * Other constructions:
     * vinflasker **med proppen i**
 
   * Is this an absolutive construction?
 
-> ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-43.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-43.png)
+> 
+&nbsp;&nbsp; ![prep-43.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-43.png)
   * Or perhaps a reduced relative clause?
 
 

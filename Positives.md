@@ -28,7 +28,10 @@ The adjectival modifier "nok" ("enough") may take the following prepositional ob
 
 prepositional object "til", which in turn may take a nominal or finite or infinitive verbal object.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pos-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pos-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pos-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pos-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pos-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pos-03.png)
+
+&nbsp;&nbsp; ![pos-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pos-01.png) 
+&nbsp;&nbsp; ![pos-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pos-02.png) 
+&nbsp;&nbsp; ![pos-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pos-03.png)
 
 Related examples ("til" is a complement of "for", "for" is an adjunct of "betænkelig"):
 
@@ -52,7 +55,8 @@ In the "nok" constructions, the predicative example where "nok" appears without 
 
   * Den er så god som ny.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-05.png)
+
+&nbsp;&nbsp; ![np-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/np-05.png)
 
 
 #### See also ####

@@ -11,9 +11,13 @@ Tobj applies to adverbs, prepositions, pronouns and nouns. Tobj can, as lobj, be
   * Han blev født **den** 22 august 1917.
   * Forestillingen varede **3** timer.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine39.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine39.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine34.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine34.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine33.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine33.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine35.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine35.png)
+&nbsp;&nbsp; ![stine39.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine39.png) 
+&nbsp;&nbsp; ![stine34.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine34.png)
+
+
+&nbsp;&nbsp; ![stine33.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine33.png) 
+&nbsp;&nbsp; ![stine35.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine35.png)
 
 List (unfinished) of verbs taking a tobj:
 

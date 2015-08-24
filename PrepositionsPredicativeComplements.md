@@ -6,11 +6,14 @@
   * **Med halvdelen af holdet syge** taber vi
   * Vi taber **med ham som formand**
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-05.png)
+
+&nbsp;&nbsp; ![prep-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-04.png) 
+&nbsp;&nbsp; ![prep-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-05.png)
 
 > Alternatively, the predicative complement could be analyzed as a dependent of the noun:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-18.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-18.png)
+
+&nbsp;&nbsp; ![prep-18.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-18.png)
 
 > However, this would be (one of the) only context where nouns could take predicative complements. In ordinary predicative constructions a verbal head is required:
 
@@ -19,7 +22,8 @@
 
 > There is a reading of "Uden Susan på holdet" where "på holdet" is a dependent of "Susan", but then it is a modifier, which helps establish the referent of Susan:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-19.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-19.png)
+
+&nbsp;&nbsp; ![prep-19.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-19.png)
 
 > The analysis of "som" as the head of the predicative complement carries over to the use of "som" + nominal as (adverbial) modifiers:
 

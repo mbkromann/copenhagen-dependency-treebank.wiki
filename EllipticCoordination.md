@@ -7,7 +7,10 @@ In elliptic coordinations, the first conjunct is used to create a complement str
   * HAN skænker kaffe TIL OS, og HUN TIL DEM.
   * Kaffe skænker HAN TIL OS, og HUN TIL DEM.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-09.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-10.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-10.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-17.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-17.png)
+
+&nbsp;&nbsp; ![coord-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-09.png) 
+&nbsp;&nbsp; ![coord-10.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-10.png) 
+&nbsp;&nbsp; ![coord-17.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-17.png)
 
 
 #### See also ####

@@ -5,7 +5,8 @@
   * Hun gav op. [cf. Hun opgav]
   * Han meldte sig til [cf. Han tilmeldte sig]
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/particle-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/particle-01.png)
+
+&nbsp;&nbsp; ![particle-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/particle-01.png)
 
   * De gik sagen igennem [gennemgik sagen](de.md)
   * De spiste med

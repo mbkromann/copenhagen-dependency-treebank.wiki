@@ -31,7 +31,8 @@ The vocative must be placed either at the beginning or the end of the sentence. 
   * Luk nu, drenge, den dør!
   * Kom nu herhen, hest!**
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/voc-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/voc-01.png)
+
+&nbsp;&nbsp; ![voc-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/voc-01.png)
 
 
 #### See also ####

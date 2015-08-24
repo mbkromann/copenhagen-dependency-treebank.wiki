@@ -9,13 +9,15 @@
 
   * De kørte **landet rundt**
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine80.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine80.png)
+
+&nbsp;&nbsp; ![stine80.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine80.png)
 
 as opposed to a time-indicating meaning:
 
   * De fester **året rundt**
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine81.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine81.png)
+
+&nbsp;&nbsp; ![stine81.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine81.png)
 
 The reasons for choosing a different analysis for the locational and time-indicating meanings are:
 

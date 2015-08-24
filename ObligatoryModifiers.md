@@ -12,7 +12,8 @@ Sometimes prepositional phrases and adverbials occur in a sentence in such a way
 
 Both "end" and "som" are a little bit like gapping constructions: "Det er bedre end i skolen" could be analysed as a short form of "Det er bedre end det er i skolen". In that case the analysis should look like this:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine62.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine62.png)
+
+&nbsp;&nbsp; ![stine62.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine62.png)
 
 > In spite of the plausibility of this analysis we have decided to let the analysis of "end" and "som" be parallel to the other constructions; but the eliptical character should be kept in mind.
 

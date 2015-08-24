@@ -5,15 +5,19 @@ Relative clauses that modify a clause are analyzed as adjuncts of the finite ver
   * Jeg har lavet kage, **som du bad mig om**.
   * De har restaureret kirken, **hvilket har pyntet en hel del**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png)
+
+&nbsp;&nbsp; ![rel-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09.png)
 
 Relatives are constructions where a clause (called the ''relative clause'') attaches itself as a "rel"-adjunct to its governor (ie, the ''relativized phrase''). The relativized phrase must satisfy a secondary role within the relativized clause, either by having a secondary filler dependency to some governor within the relative clause, or by being the antecedent of some relative or interrogative pronoun within the first phrase in the relative clause. The verb in the relative clause must either have V2 word order, or V3 verb order where the first
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-03.png)
+
+&nbsp;&nbsp; ![rel-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-01.png) 
+&nbsp;&nbsp; ![rel-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-03.png)
 
 Relatives can be quite confusing, when there is more than one and it is combined with it-clefts and and expletives:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-18.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-18.png)
+
+&nbsp;&nbsp; ![rel-18.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-18.png)
 
 The relative pronoun is analyzed as a dependent of some head inside the relative clause. In the case of subject and object relatives, the governor is a verb. In other cases the relative pronoun is a dependent of a preposition:
 
@@ -22,7 +26,9 @@ The relative pronoun is analyzed as a dependent of some head inside the relative
   * ham **som vi ser på**
   * det tidspunkt **på hvilket han mente vi var skøre**
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-14.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-14.png)
+
+&nbsp;&nbsp; ![rel-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-05.png) 
+&nbsp;&nbsp; ![rel-14.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-14.png)
 
 Note that whether the preposition is pied-piped with the relative pronoun to the front of the clause or not makes no difference for the dependency structure (without pied-piping we simply have a discontinuous PP). It does make a difference for the choice of relative pronoun: "hv"-pronoun for pied-piping and "som" when the preposition is not pied-piped. This correlation is captured in the lexicon.
 
@@ -30,24 +36,29 @@ The relative pronoun is anaphorically dependent on the element that the relative
 
 The relative pronoun may itself have dependents, as in the case of the genitive relative pronoun "hvis":
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-08.png)
+
+&nbsp;&nbsp; ![rel-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-08.png)
 
 Some terminology: ''relativized word'' = word that has been extracted from below the relative verb; ''relative verb'' = verb that heads the relative clause; ''relativizer'' = optional relative pronoun or prepositional phrase with embedded relative pronoun.
 
 In relative clauses without a relative pronoun, the function of the modified element with respect to the internal syntax of the relative clause is indicated via a filler dependency:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-13.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-13.png)
+
+&nbsp;&nbsp; ![rel-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-02.png) 
+&nbsp;&nbsp; ![rel-13.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-13.png)
 
 Relative clauses that modify a clause are analyzed as adjuncts of the finite verb. For these we use the special adjunct edge rel, which is also used for relative clauses that modify nominals.
 
   * Jeg har lavet kage, **som du bad mig om**.
   * De har restaureret kirken, **hvilket har pyntet en hel del**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png)
+
+&nbsp;&nbsp; ![rel-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09.png)
 
 The relative pronoun does not always pick up the reference from the last phrase of the relativized sentence. Especially in constructions with "det + være + pred", the relativized phrase is "det", if "det" does not refer to something previously mentioned.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine17.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine17.png)
+
+&nbsp;&nbsp; ![stine17.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine17.png)
 
 > A reconstruction reveals the correct analysis:
 
@@ -68,7 +79,11 @@ The relative pronoun does not always pick up the reference from the last phrase 
 
 These examples are analyzed just like normal relative clauses:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-10.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-10.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-16.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-16.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-09.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-17.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-17.png)
+
+&nbsp;&nbsp; ![interrogative-10.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-10.png) 
+&nbsp;&nbsp; ![rel-16.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-16.png) 
+&nbsp;&nbsp; ![interrogative-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-09.png) 
+&nbsp;&nbsp; ![rel-17.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-17.png)
 
 Wh-relatives differ from normal relatives by not allowing the relative pronoun "som" for objects and subjects, but otherwise they have the same properties, including the obligatory use of the relative pronoun "der" in subject relatives and the optionality of the relative clause, as in:
 
@@ -80,11 +95,14 @@ Wh-relatives differ from normal relatives by not allowing the relative pronoun "
 
 In the "hvor + AN"-constructions it is difficult whether to consider "hvor" a modifier of the adjective or to consider "hvor" as the head of the relative clause. We have decided to follow the "hvor"-as-modifier-analysis:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine04.png)
+
+&nbsp;&nbsp; ![stine03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine03.png) 
+&nbsp;&nbsp; ![stine04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine04.png)
 
 > An alternative would be to follow the intuition that "hvor" must be the head of the relative clause. Such an analysis would look like this:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine05.png)
+
+&nbsp;&nbsp; ![stine05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine05.png)
 
 > The problem with this analysis is, that it conflicts with the understanding of "hvor" as a modifier to "svært" and of "svært" being the head of the predicative frase. We would not like to say that "hvor" is the [pred](pred.md) of "være", and the consequence is that the analysis points out to heads of the frase "hvor svært".
 
@@ -127,7 +145,8 @@ Independent relatives have the same form as embedded interrogatives, but the two
   * Jeg har lavet kage, som du bad mig om.
   * Huset er grønt, hvilket er en dejlig farve.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png)
+
+&nbsp;&nbsp; ![rel-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09.png)
 
 **Reduced relatives.**
 
@@ -135,7 +154,8 @@ Independent relatives have the same form as embedded interrogatives, but the two
   * huer **strikket i ren uld** (cf. huer **som er** strikket i ren uld)
   * en maskine **konstrueret efter særlige principper** (cf. en maskine **som er** konstrueret efter særlige principper)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/mod-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/mod-01.png)
+
+&nbsp;&nbsp; ![mod-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/mod-01.png)
 
 > German data (judgements by Sabine Kirchmeier-Andersen):
 
@@ -146,9 +166,10 @@ Independent relatives have the same form as embedded interrogatives, but the two
   * Ich frage wer/**wen die Schüler verachtet.
   * Ich frage wen/**wer die Schüler verachten.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-04.png)
 
-> An alternative is to extend the analysis of [independent relatives](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/#____id_rel) to embedded interrogatives. Under this analysis the "wh"-word is the head of the construction which takes the finite verb as a rel dependent. Arguments in favor of the relative clause analysis:
+&nbsp;&nbsp; ![interrogative-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-04.png)
+
+> An alternative is to extend the analysis of [independent relatives](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/#____id_rel) to embedded interrogatives. Under this analysis the "wh"-word is the head of the construction which takes the finite verb as a rel dependent. Arguments in favor of the relative clause analysis:
 
   * The fact that the two constructions display the same word order follows naturally.
   * The tagger need not distinguish the two constructions in the treebank.
@@ -180,7 +201,10 @@ Penn Treebank (1995 Bracketing Guidelines pp. 169-170)) also distinguishes indep
 
 In the DG analysis, we always assume that the relativizing phrase lands on the relativized phrase with a "relz" landing edge. This is not shown in the treebank analyses, but corresponds to the following graphs:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01dg.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01dg.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05dg.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05dg.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09dg.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09dg.png)
+
+&nbsp;&nbsp; ![rel-01dg.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-01dg.png) 
+&nbsp;&nbsp; ![rel-05dg.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-05dg.png) 
+&nbsp;&nbsp; ![rel-09dg.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09dg.png)
 
 Hudson analyzes relative pronouns as heads of the relative clause, which allows him to avoid the use of anaphoric references (he does not deal with relative prepositional phrases, eg, "til hvem") and give a more uniform account of relative clauses with and without relative pronouns. This analyzes may have great advantages during parsing as well, because the relative pronoun can be attached right away.
 
@@ -188,7 +212,8 @@ Another (perhaps even more attractive) analysis is to: (1) in subject relatives,
 
 > Post-nominal modifiers headed by a perfect participle could be analyzed as reduced subject relative clauses:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-15.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-15.png)
+
+&nbsp;&nbsp; ![rel-15.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-15.png)
 
 Alternatively, this construction can be analyzed as a regular mod adjunct, headed by the perfect participle. The internal structure of the modifier is the same under this analysis. The only difference is that `mod' replaces `rel'.
 
@@ -209,7 +234,9 @@ In the corpus we have only come across a few examples, 9 examples of the followi
 
 > Examples of analysis follow below:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine89a.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine89a.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine89b.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine89b.png)
+
+&nbsp;&nbsp; ![stine89a.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine89a.png) 
+&nbsp;&nbsp; ![stine89b.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine89b.png)
 
 #### "Ligesom" and "som" ####
 
@@ -220,15 +247,18 @@ In the corpus we have only come across a few examples, 9 examples of the followi
 
 > Here are some examples of the different analyses:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png)
+
+&nbsp;&nbsp; ![rel-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09.png)
 
 > Here "som" could be replaced by "ligesom". If we do not analyse this as a relative clause, the analysis would look like this:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine87.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine87.png)
+
+&nbsp;&nbsp; ![stine87.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine87.png)
 
 > Here "bede om" obviously lacks an object, and this indicates, that the relative-analysis is correct. Here is another example:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine88.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine88.png)
+
+&nbsp;&nbsp; ![stine88.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine88.png)
 
 > This is an analysis parallel to the non-relative analysis above, but with this example there is no part missing; the sentence is complete. A relative analysis would therefore be wrong here.
 
@@ -242,7 +272,8 @@ These to tests for whether it is a relative or not, point in two directions. We 
 
 Regarding the adverbial "så længe", we believe that the correct analysis is that "så længe" takes a sentence as a relative. This is because this phrase actually tends to be able to take the relative pronoun "som" (e.g. "Jeg sover lige så længe, som jeg har lyst til"). Here is an axample of the analysis:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine09.png)
+
+&nbsp;&nbsp; ![stine09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine09.png)
 
 
 #### See also ####

@@ -7,7 +7,9 @@ Passivization converts the subject of an active verb into an "af"-complement (ta
   * Peter **blev givet** en stor gave. [-&gt; subj](iobj.md)
   * Sagen **bliver set** på af politiet. [of pobj -&gt; subj](nobj.md)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/passive-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/passive-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/passive-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/passive-02.png)
+
+&nbsp;&nbsp; ![passive-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/passive-01.png) 
+&nbsp;&nbsp; ![passive-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/passive-02.png)
 
 Almost all verbs in Danish have a passive infinitive, present, past and past participle form. The passivization converts the subject into an "af"-complement of the verb, and converts either a direct object, and indirect object, or the nominal object of a prepositional object into a new subject.
 

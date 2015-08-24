@@ -6,7 +6,9 @@ We use "pobj" for complements headed by a preposition. Some prepositional comple
   * Han ventede **på dem**.
   * Sagen blev undersøgt **af politiet**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pobj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pobj-01.png)
+
+&nbsp;&nbsp; ![val-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-04.png) 
+&nbsp;&nbsp; ![pobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pobj-01.png)
 
 Further special examples:
 

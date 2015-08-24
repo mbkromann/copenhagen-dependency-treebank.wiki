@@ -15,9 +15,14 @@ Lobj applies to adverbs ("rejse **ud** i verden"), prepositions ("rejse **til** 
   * Hun stillede posen **allerinderst**.
   * Vi er gået for **langt**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine31.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine31.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine32.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine32.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine36.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine36.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine37.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine37.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine38.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine38.png)
+&nbsp;&nbsp; ![stine31.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine31.png) 
+&nbsp;&nbsp; ![stine32.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine32.png) 
+&nbsp;&nbsp; ![stine36.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine36.png)
+
+
+&nbsp;&nbsp; ![stine37.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine37.png) 
+&nbsp;&nbsp; ![stine38.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine38.png)
 
 List (unfinished) of verbs taking a lobj:
 

@@ -15,7 +15,8 @@
   * Have svært/let/nemt ved noget ("ved" pobj to A)
   * Det samme skuespil som i sidste uge ("som" pobj to "samme")
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/adj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/adj-01.png)
+
+&nbsp;&nbsp; ![adj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/adj-01.png)
 
 
 #### See also ####

@@ -2,7 +2,11 @@
 
 **Predicative complement** The dependency label "pred" is used for predicative complements. Semantically, these can be oriented towards the subject or the object. A predicative complement can be (headed by) a preposition, noun, adverb, adjective, article (indefinite pronoun), or present participle. Subject-oriented predicative complements occur with copula verbs like "være", "synes", "blive":
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-10.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-10.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-03.png)
+
+&nbsp;&nbsp; ![copula-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-04.png) 
+&nbsp;&nbsp; ![copula-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-05.png) 
+&nbsp;&nbsp; ![copula-10.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-10.png) 
+&nbsp;&nbsp; ![pred-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-03.png)
 
 Object-oriented predicative complements are found in resultative constructions:
 
@@ -18,9 +22,12 @@ and with verbs like "finde" and "kalde":
   * Hun havde penge **til\_gode**.
   * Hun følte sig **respekteret**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-02.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine25.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine25.png)
+&nbsp;&nbsp; ![pred-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-01.png) 
+&nbsp;&nbsp; ![pred-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-02.png)
+
+
+&nbsp;&nbsp; ![stine25.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine25.png)
 
 Fixed expressions:
 
@@ -35,7 +42,8 @@ There are also constructions that could be considered prepositional predicative 
 
 These could be analyzed in terms of pred as follows:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-05.png)
+
+&nbsp;&nbsp; ![pred-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-05.png)
 
 Predicative complements must be distinguished from predicative adjuncts/modifiers, which describe some circumstance of the event denoted by the verb:
 

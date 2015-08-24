@@ -8,13 +8,15 @@ External topics are sentence-initial or sentence-final phrases that are duplicat
   * Er hun ikke lidt underlig idag, **hende Marie**?
   * **Marie**, hende har jeg ikke set meget til på det seneste.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/xtop-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/xtop-01.png)
+
+&nbsp;&nbsp; ![xtop-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/xtop-01.png)
 
 If the main sentence is V2 ("declarative"), then there is a strong preference for the resumptive pronoun to immediately succeed the external topic by topicalization. If the main sentence is V1 ("interrogative"), then normal word order is preserved, and the resumptive pronoun does not have to immediately succeed the external topic.
 
 The construction "når X, så Y" is analyzed as an external topic construction as well:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/xtop-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/xtop-02.png)
+
+&nbsp;&nbsp; ![xtop-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/xtop-02.png)
 
 External topics are sentence-initial phrases that are duplicated by a pronoun within the sentence. If the main sentence is V2 ("declarative"), then there is a strong preference for the resumptive pronoun to immediately succeed the external topic by topicalization. If the main sentence is V1 ("interrogative"), then normal word order is preserved, and the resumptive pronoun does not have to immediately succeed the external topic.
 

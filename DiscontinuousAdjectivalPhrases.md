@@ -8,7 +8,11 @@
   * Manden er vanskelig at overtale.
   * en så god kage at det ikke kan beskrives
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-04.png)
+
+&nbsp;&nbsp; ![np-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/np-01.png) 
+&nbsp;&nbsp; ![np-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/np-02.png) 
+&nbsp;&nbsp; ![np-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/np-03.png) 
+&nbsp;&nbsp; ![np-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/np-04.png)
 
 
 #### See also ####

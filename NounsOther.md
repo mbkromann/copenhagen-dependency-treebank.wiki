@@ -88,7 +88,8 @@ al/alt/alle hel/helt/hele mig dig ham hende den det Dem sig hinanden os jer dem 
 
 > The pronoun "ham" ("him") may take any definite noun or pronoun as its nominal complement:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-12.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/np-12.png)
+
+&nbsp;&nbsp; ![np-12.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/np-12.png)
 
 
 #### See also ####

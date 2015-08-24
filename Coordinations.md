@@ -8,7 +8,12 @@ The first conjunct is analyzed as the head of the construction, coordinators are
   * æbler og pærer, tomater
   * æbler, og pærer eller tomater
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-02a.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-02a.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-02b.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-02b.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-04.png)
+
+&nbsp;&nbsp; ![coord-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-01.png) 
+&nbsp;&nbsp; ![coord-02a.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-02a.png) 
+&nbsp;&nbsp; ![coord-02b.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-02b.png) 
+&nbsp;&nbsp; ![coord-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-03.png) 
+&nbsp;&nbsp; ![coord-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-04.png)
 
 coordination of modifiers in nominal phrases:
 
@@ -19,9 +24,15 @@ coordination of modifiers in nominal phrases:
   * gule og røde blomster
   * gule, røde og violette blomster
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine19.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine19.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine20.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine20.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine21.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine21.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine22.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine22.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine23.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine23.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine24.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine24.png)
+&nbsp;&nbsp; ![stine19.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine19.png) 
+&nbsp;&nbsp; ![stine20.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine20.png) 
+&nbsp;&nbsp; ![stine21.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine21.png)
+
+
+&nbsp;&nbsp; ![stine22.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine22.png) 
+&nbsp;&nbsp; ![stine23.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine23.png) 
+&nbsp;&nbsp; ![stine24.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine24.png)
 
 Discontinuous coordinations:
 
@@ -29,7 +40,8 @@ Discontinuous coordinations:
   * Sur kan han ikke lide at være, eller vred.
   * Hun giver katten noget vand, og hunden.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-08.png)
+
+&nbsp;&nbsp; ![coord-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-08.png)
 
 In VP coordinations, the conjuncts may share peripheral dependents (ie, an adjacent set of dependents at the left periphery and the right periphery, respectively). (In the parser, but not the treebank, these dependents receive a special "shared" dependency to the head of the first conjunct.)
 
@@ -37,7 +49,11 @@ In VP coordinations, the conjuncts may share peripheral dependents (ie, an adjac
   * Han lytter til og ser elefanterne.
   * Han skal lytte til og kan se på elefanterne.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-14.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-14.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-06.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-06.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/coord-07.png)
+
+&nbsp;&nbsp; ![coord-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-05.png) 
+&nbsp;&nbsp; ![coord-14.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-14.png) 
+&nbsp;&nbsp; ![coord-06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-06.png) 
+&nbsp;&nbsp; ![coord-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/coord-07.png)
 
 
 #### See also ####

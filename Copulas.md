@@ -10,15 +10,21 @@
 
 Analysis of "som X"-constructions is done as follows: (1) Analyze "som X" as a relative, if possible:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-03.png)
+
+&nbsp;&nbsp; ![som-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/som-03.png)
 
 (2) If you can insert "så vel" ("as well") in front of "som", then analyze "som X" as a coordination:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-06.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-06.png)
+
+&nbsp;&nbsp; ![som-06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/som-06.png)
 
 (3) If "som X" functions like a predication "er X" (ie, "historien som fortalt" ---&gt; "historien er fortalt" / "story as told" ---&gt; "story is told", then "som X" is analyzed just like "er X" ). -- that is, "X" is a predicative "pred", unless "X" is a verb, in which case we choose "vobj" instead:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/som-05.png)
+
+&nbsp;&nbsp; ![som-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/som-01.png) 
+&nbsp;&nbsp; ![som-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/som-02.png) 
+&nbsp;&nbsp; ![som-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/som-04.png) 
+&nbsp;&nbsp; ![som-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/som-05.png)
 
   * Moskva er ganske rigtigt en by i Rusland, som hævdet af Marie.
 

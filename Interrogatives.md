@@ -2,7 +2,9 @@
 
 Polar questions, including alternative questions, exhibit subject-verb inversion. The dependency structure, however, is identical to that of the corresponding declarative:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-07.png)
+
+&nbsp;&nbsp; ![interrogative-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-01.png) 
+&nbsp;&nbsp; ![interrogative-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-07.png)
 
 In wh-interrogatives the "wh"-word usually occupies the sentence-initial position, irrespective of its dependency role:
 
@@ -14,7 +16,11 @@ In wh-interrogatives the "wh"-word usually occupies the sentence-initial positio
 
 Again, the linear order has no effect on the dependency structure, which is identical to that of the corresponding declarative clauses. This holds true also in cases of 'long' extraction, where the governor for the wh-word belongs to an embedded clause (last example).
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-08.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/adj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/adj-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-03.png)
+
+&nbsp;&nbsp; ![interrogative-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-02.png) 
+&nbsp;&nbsp; ![interrogative-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-08.png) 
+&nbsp;&nbsp; ![adj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/adj-01.png) 
+&nbsp;&nbsp; ![interrogative-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-03.png)
 
 Note that "hvad" is also used to question verbal complements, but is still tagged as "dobj" in this case:
 
@@ -22,11 +28,14 @@ Note that "hvad" is also used to question verbal complements, but is still tagge
 
 Embedded polar questions are headed by "om", which we analyze as a preposition that takes a verbal complement
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-05.png)
+
+&nbsp;&nbsp; ![interrogative-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-05.png)
 
 Tag questions are adjuncts (mod) to the finite verb of the tagged clause. Note that the verb in the tag bears a filler dependency to an element of the matrix clause.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-06.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-06.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-11.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/interrogative-11.png)
+
+&nbsp;&nbsp; ![interrogative-06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-06.png) 
+&nbsp;&nbsp; ![interrogative-11.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/interrogative-11.png)
 
 As an alternative one can analyze "om" as a conjunction, which is linked to the external governor (the finite verb of the matrix clause) by a special complement edge (or possibly as a dobj). Two facts speak in favor of the preposition analysis:
 

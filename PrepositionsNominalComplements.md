@@ -7,7 +7,9 @@
   * uden at de faldt
   * uden at falde
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/prep-02.png)
+
+&nbsp;&nbsp; ![prep-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-01.png) 
+&nbsp;&nbsp; ![prep-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-02.png)
 
 > The analysis of "at"-complements as nobj is consistent with their analysis as dobj when occurring as complements to verbs. If the analysis of "at"+infinitive is changed, it should be changed across the board.
 

@@ -7,7 +7,8 @@
   * En god mand.
   * Den gode mand.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/ap-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/ap-01.png)
+
+&nbsp;&nbsp; ![ap-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/ap-01.png)
 
   * spor sjovt
   * han kommer hurtigst muligt

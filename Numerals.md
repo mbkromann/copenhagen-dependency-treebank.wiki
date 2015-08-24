@@ -6,7 +6,10 @@ A numeral phrase has a ''phrasal value'', which is the numerical value of the en
 
 In addition to being determiners (ie, pronouns that take an optional noun complement) when they are not governed by another numeral, numerals can also take two optional numeral complements: a ''multiplicative numeral complement'' on the immediate left (with complement edge "numm"), and an ''additive numeral complement'' on the immediate right (with complement edge "numa"). In the absence of an additive complement, the numeral may be coordinated with another numeral by means of the coordinator "og" ("and"), and the coordinator and the second conjunct are then interpreted as an additive adjunct of the head numeral. Some example analyses of numeral phrases are shown below:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-03.png)
+
+&nbsp;&nbsp; ![num-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/num-01.png) 
+&nbsp;&nbsp; ![num-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/num-02.png) 
+&nbsp;&nbsp; ![num-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/num-03.png)
 
 The phrasal value of any composite numeral phrase can be computed by multiplying the head value of the head with the phrasal value of the multiplicative complement, and then adding the phrasal value of any additive complement or adjunct. Thus, the value of "tre hundrede og to" is computed as (3) **100 + (2) = 302, and the value of "to og tyve tusind tre hundrede og to" is computed as (2 + (20))** 1000 + ((3) **100 + (2)) = 22,302.**
 
@@ -54,7 +57,9 @@ A numeral can also be transformed into a common noun by adding the suffix "+er",
 
 Numerals also differ from adjectives by having no inflection for degree or definiteness, and by lacking the ability to appear in prototypical adjectival constructions like "mere X end Y" ("more X than Y"). The most frequently proposed argument for the adjectival analysis is that numerals superficially seem to appear in the same position as adjectives in examples like "de sødeste tre små elefanter", ie, between the determiner and the common noun. However, the pronominal analysis (below left) -- where "tre" is a pronoun that acts as complement of "de" and takes "elefanter" as its complement -- explains the word order just as well, so the adjectival analysis (below right) has no advantage over the pronominal analysis in this respect either.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-04a.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-04a.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-04b.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/num-04b.png)
+
+&nbsp;&nbsp; ![num-04a.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/num-04a.png) 
+&nbsp;&nbsp; ![num-04b.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/num-04b.png)
 
 Thus, the end result is that we have found no compelling evidence in favour of the adjectival analysis, whereas we have found many compelling reasons to analyze numerals as special pronouns -- particularly because of their ability to function as determiners, and to function as subjects and objects on their own. For these reasons, we think that numerals should be classified as a special subclass of pronouns.
 

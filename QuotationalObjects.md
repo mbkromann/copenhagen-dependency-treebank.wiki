@@ -22,18 +22,22 @@ The label "qobj" is used to indicate a connection bewteen a verb and a quotation
 
 > Here are some examples of analysis:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine73.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine73.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine74.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine74.png)
+&nbsp;&nbsp; ![stine73.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine73.png)
+
+
+&nbsp;&nbsp; ![stine74.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine74.png)
 
 > If the quotation is split in two, the analysis is unchanged:
 
   * "Spis din mad, så du kan blive en stor dreng," sagde Carla.
   * "Spis din mad," sagde Carla, "så du kan blive en stor dreng".
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine85.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine85.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine86.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine86.png)
+&nbsp;&nbsp; ![stine85.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine85.png)
+
+
+&nbsp;&nbsp; ![stine86.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine86.png)
 
 
 #### See also ####

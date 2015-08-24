@@ -13,17 +13,21 @@ Note that some punctuation signs can be used as more than one kind of marker: eg
 
 For **unary markers**, the direction of the dependency is determined by whether the marker is proclitic, enclitic, or a separator. We do not allow extraction of markers (ie, the governor and landing site of a marker must always coincide), so in order to determine the dependency, we need to look at all possible landing sites in the given direction, and determine which one of them licenses the marker. For example, the comma in the graph below is enclitic, so it must attach to an adjacent phrase whose head is on the left (eg, "løbe", "ville", or "at"). The comma rules for Danish mandate a comma after a finite verb with an overt subject, so the natural licensor of the comma is the finite verb "ville". Periods are always attached to the top node of the sentence, so in this case, the period is attached to "vidste".
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-01b.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-01b.png)
+
+&nbsp;&nbsp; ![punct-01b.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/punct-01b.png)
 
 In the examples below, the continuity requirement on punctuation signs and the enclitic nature of "," and ":" (respectively) means that there is only one possible governor of "," and ":", namely "fløjtede" and "et". Again, the sentence final punctuation sign is analyzed as an adjunct of the top node in the sentence.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-02.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-04.png)
+&nbsp;&nbsp; ![punct-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/punct-02.png)
+
+
+&nbsp;&nbsp; ![punct-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/punct-04.png)
 
 In the relative clause below, the first comma is forced by continuity and the leftwards direction of the dependency, and the second comma is licensed by the verbal head of the relative clause (in Danish, all verb phrases containing a subject must end with a comma, unless the phrase ends in an even more prominent punctuation mark like ".", "!" or "?").
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/punct-07.png)
+
+&nbsp;&nbsp; ![punct-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/punct-07.png)
 
 
 #### See also ####

@@ -2,11 +2,17 @@
 
 **Subject** The dependency label subj is used for the subject of a finite (tensed?) verb. The subject can be a nominal, an infinitive construction headed by "at", or a finite clause headed by "at":
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/subject-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/subject-02.png)
+
+&nbsp;&nbsp; ![val-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-01.png) 
+&nbsp;&nbsp; ![inf-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/inf-02.png) 
+&nbsp;&nbsp; ![subject-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/subject-02.png)
 
 Verbal complements of a modal or auxiliary verb share the subject via a [subj](subj.md) filler:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/subject-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/subject-01.png)
+
+&nbsp;&nbsp; ![inf-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/inf-01.png) 
+&nbsp;&nbsp; ![copula-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-01.png) 
+&nbsp;&nbsp; ![subject-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/subject-01.png)
 
 **Expletive subject** Any verb that does not have a direct object can undergo expletive shift -- that is, the subject is converted into a direct object, with the additional restriction that it must be indefinite, and a locative or temporal adverbial (usually "der") becomes a formal subject (expl) (an observation due to Richard Hudson). This provides a method for determining whether the object in a verb with a single object is a direct or indirect object.
 
@@ -15,29 +21,41 @@ Verbal complements of a modal or auxiliary verb share the subject via a [subj](s
   * Der er tilfaldet den ældste datter en stor pengesum.
   * I en drøm vil åbenbares Guds formål med dig, Johannes.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-03.png)
+
+&nbsp;&nbsp; ![val-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-05.png) 
+&nbsp;&nbsp; ![expl-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-03.png)
 
 Complements of the finite verb share the expletive subject via a [expl](expl.md) filler.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-02.png)
+
+&nbsp;&nbsp; ![expl-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-01.png) 
+&nbsp;&nbsp; ![expl-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-02.png)
 
 **Direct object** We use the dependency label dobj for the direct object of a verb, including the single, non-subject, nominal complement of transitive verbs, the theme argument of ditransitive verbs, and the accusative object of accusative-with-infinite constructions:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-01.png)
+
+&nbsp;&nbsp; ![val-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-02.png) 
+&nbsp;&nbsp; ![val-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-03.png) 
+&nbsp;&nbsp; ![dobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-01.png)
 
 Note that dobj is also used for complements headed by "at", consistent with our analysis of "at" as a pronoun that takes a verbal complement. The lexical entry of the governing verb specifices that its dobj must be headed by "at". [RAISING AND CONTROL](SEE.md)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-03.png)
+
+&nbsp;&nbsp; ![dobj-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-02.png) 
+&nbsp;&nbsp; ![dobj-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-03.png)
 
 **Indirect object** We use iobj for indirect objects of ditransitive verbs. This argument expresses the beneficiary or recipient.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-03.png)
+
+&nbsp;&nbsp; ![val-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-03.png)
 
 Note that when this argument is expressed with a preposition ("Han viste den til hende") it is tagged as a prepositional object, and not an indirect object (jvf. ex 31).
 
 **Prepositional object\*We use pobj for complements headed by a preposition. Some prepositional complement express a (physical) location or direction, others express more abstract relations. In the latter case the verb typically subcategorizes for a specific preposition.**
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/val-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pobj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pobj-01.png)
+
+&nbsp;&nbsp; ![val-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-04.png) 
+&nbsp;&nbsp; ![pobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pobj-01.png)
 
 It is important to distinguish prepositional complements from prepositional modifiers:
 
@@ -46,15 +64,25 @@ It is important to distinguish prepositional complements from prepositional modi
 
 **Verbal complement** The label vobj is used for (non-finite only?) verbal complements. Bare infinitives occur as verbal complements of modal verb and verbs of perception and permission:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/vobj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/vobj-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-01.png)
+
+&nbsp;&nbsp; ![inf-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/inf-01.png) 
+&nbsp;&nbsp; ![vobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/vobj-01.png) 
+&nbsp;&nbsp; ![dobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-01.png)
 
 Past participles occur as vobj of auxiliary verbs, including the passive auxiliary "blive".
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/subject-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/subject-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/vobj-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/vobj-02.png)
+
+&nbsp;&nbsp; ![copula-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-01.png) 
+&nbsp;&nbsp; ![subject-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/subject-01.png) 
+&nbsp;&nbsp; ![vobj-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/vobj-02.png)
 
 **Predicative complement** The dependecy label pred is used for predicative complements. Semantically, these can be oriented towards the subject or the object. Subject-oriented predicative complements occur with copula verbs like "være", "synes", "blive":
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-10.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-10.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-03.png)
+
+&nbsp;&nbsp; ![copula-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-04.png) 
+&nbsp;&nbsp; ![copula-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-05.png) 
+&nbsp;&nbsp; ![copula-10.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-10.png) 
+&nbsp;&nbsp; ![pred-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-03.png)
 
 As the examples show, a predicative complement can be (headed by) an adjective, noun, preposition, or adverb. [ABOUT VERBAL FORMS LIKE 'DOMINERENDE' IN 'HAN ER DOMINERENDE'?](WHAT.md)
 
@@ -64,20 +92,23 @@ Note that unmodified nominal complements that describe the subjects profession, 
 
 Object-oriented predicative complements are found in resultative constructions:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-01.png)
+
+&nbsp;&nbsp; ![pred-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-01.png)
 
 [Q: ARE THERE SUBJECT-ORIENTED RESULTATIVES?]
 
 and as the predicative complement of a verb like "finde":
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/pred-02.png)
+
+&nbsp;&nbsp; ![pred-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-02.png)
 
 **Particle** We use the label part for verbal particles. These are (always?) separable prefixes, which elsewhere occur together with the verb in a complex word form:
 
   * Hun gav op. [cf. Hun opgav]
   * Han meldte sig til [cf. Han tilmeldte sig]
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/particle-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/particle-01.png)
+
+&nbsp;&nbsp; ![particle-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/particle-01.png)
 
   * De gik sagen igennem [gennemgik sagen](de.md)
   * De spiste med
@@ -89,19 +120,26 @@ and as the predicative complement of a verb like "finde":
 
 Infinitives occur as verbal complements to "to", which we analyze as a pronoun. "to" + infinitive occurs as subject of a verb:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/inf-02.png)
+
+&nbsp;&nbsp; ![inf-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/inf-02.png)
 
 as a nominal complement in raising structures:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/raising-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/raising-01.png)
+
+&nbsp;&nbsp; ![raising-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/raising-01.png)
 
 and as a nominal complement in control structures:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-3.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-3.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-4.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-4.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-5.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-5.png)
+
+&nbsp;&nbsp; ![control-3.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-3.png) 
+&nbsp;&nbsp; ![control-4.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-4.png) 
+&nbsp;&nbsp; ![control-5.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-5.png)
 
 Some control verbs take a bare infinitival complement (without "at"):
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-1.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-1.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-2.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/control-2.png)
+
+&nbsp;&nbsp; ![control-1.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-1.png) 
+&nbsp;&nbsp; ![control-2.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/control-2.png)
 
 [QUESTION: DO THE SUBJECT FILLERS HAVE SYNTACTIC REALITY?]
 
@@ -180,7 +218,9 @@ External topics are sentence-initial phrases that are duplicated by a pronoun wi
 
 ### Wh-questions ###
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-06.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-06.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-07.png)
+
+&nbsp;&nbsp; ![rel-06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-06.png) 
+&nbsp;&nbsp; ![rel-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-07.png)
 
 ### Relatives ###
 
@@ -190,14 +230,18 @@ Subject relatives:
   * drengen der løber
   * drengen som løber
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-04.png)
+
+&nbsp;&nbsp; ![rel-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-01.png) 
+&nbsp;&nbsp; ![rel-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-04.png)
 
 Object relatives:
 
   * barnet som vi mader
   * barnet vi mader
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-03.png)
+
+&nbsp;&nbsp; ![rel-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-02.png) 
+&nbsp;&nbsp; ![rel-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-03.png)
 
 Other relatives that modify nouns:
 
@@ -207,7 +251,9 @@ Other relatives that modify nouns:
   * manden efter hvis mening vi var skøre
   * det tidspunkt på hvilket han mente vi var skøre
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-08.png)
+
+&nbsp;&nbsp; ![rel-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-05.png) 
+&nbsp;&nbsp; ![rel-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-08.png)
 
 VP-relativer:
 
@@ -216,7 +262,9 @@ VP-relativer:
   * Ham, som vi har vidst længe, kendte hun ikke.
   * Ham, som vi har kendt længe, hørte hun ikke.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-09.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-10.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-10.png)
+
+&nbsp;&nbsp; ![rel-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-09.png) 
+&nbsp;&nbsp; ![rel-10.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-10.png)
 
 Reduced relative clauses:
 
@@ -226,7 +274,8 @@ Discontinuous relatives:
 
   * Vi har med en gruppe unge at gøre som hele døgnet er omgivet af forældre og kammerater (TV-avisen, 5.6. 2002)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-12.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/rel-12.png)
+
+&nbsp;&nbsp; ![rel-12.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/rel-12.png)
 
 ### Expletives ###
 
@@ -238,7 +287,10 @@ The expletive subject is labeled "expl" in the graph, also for any intervening a
   * I en drøm vil åbenbares Guds formål med dig, Johannes.
   * Her/der er tale om et klokkeklart mord.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/expl-02.png)
+
+&nbsp;&nbsp; ![expl-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-01.png) 
+&nbsp;&nbsp; ![expl-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-03.png) 
+&nbsp;&nbsp; ![expl-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-02.png)
 
 ### Passives ###
 
@@ -283,23 +335,32 @@ The copula verb "være" occurs in several different syntactic contexts. We assum
 
 1. "være" takes a subject and a perfective, unaccusative, verbal complement:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-01.png)
+
+&nbsp;&nbsp; ![copula-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-01.png)
 
 2. "være" takes a subject and a predicate complement, which can be an adjective, noun, preposition or adverbial:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-03.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-04.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-04.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-05.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-05.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-06.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-06.png)
+
+&nbsp;&nbsp; ![copula-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-02.png) 
+&nbsp;&nbsp; ![copula-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-03.png) 
+&nbsp;&nbsp; ![copula-04.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-04.png) 
+&nbsp;&nbsp; ![copula-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-05.png) 
+&nbsp;&nbsp; ![copula-06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-06.png)
 
 3. "være" takes an expletive subject and a nominal complement, which is typically indefinite (see section on expletive constructions):
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-07.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-07.png)
+
+&nbsp;&nbsp; ![copula-07.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-07.png)
 
 Clefts are analysed as instances of the second valency frame, where the relative clause is an extraposed dependent of the subject:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-08.png)
+
+&nbsp;&nbsp; ![copula-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-08.png)
 
 The same dependency structure is found without extraposition in:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-09.png)
+
+&nbsp;&nbsp; ![copula-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-09.png)
 
 
 

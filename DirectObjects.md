@@ -1,8 +1,11 @@
 ## Direct Objects ##
 
-Direct objects ('dobj') also occur in constructions with object-control (see [control](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/#control)). Non-subject complements headed by "at" are usually analyzed as direct objects, but can also be predicatives (see our analysis of [at](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/nounsT.html#at-pronoun)).
+Direct objects ('dobj') also occur in constructions with object-control (see [control](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/#control)). Non-subject complements headed by "at" are usually analyzed as direct objects, but can also be predicatives (see our analysis of [at](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/nounsT.html#at-pronoun)).
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/dobj-03.png)
+
+&nbsp;&nbsp; ![dobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-01.png) 
+&nbsp;&nbsp; ![dobj-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-02.png) 
+&nbsp;&nbsp; ![dobj-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-03.png)
 
 Note that the reflexive object of socalled "inherently reflexive" verbs as well as "measure objects" are tagged as 'dobj', although these constructions do not allow passivization:
 

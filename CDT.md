@@ -20,7 +20,7 @@ CDT3 uses a much improved annotation scheme, compared to the annotation scheme u
 
 ## License ##
 
-The treebanks are released to the computational linguistics and natural language processing community under an open-source license (the [GNU General Public License](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/LICENSE-GPL)). The license means that you can use the treebank freely, both for research and commercially, but if you create or distribute a linguistic resource that is derived from the treebanks, either on its own or as a part of a software application or service, the derived linguistic resource must be made freely available under the GPL. For borderline cases and special licensing needs, please contact Matthias Buch-Kromann <matthias@buch-kromann.dk>.
+The treebanks are released to the computational linguistics and natural language processing community under an open-source license (the [GNU General Public License](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/LICENSE-GPL)). The license means that you can use the treebank freely, both for research and commercially, but if you create or distribute a linguistic resource that is derived from the treebanks, either on its own or as a part of a software application or service, the derived linguistic resource must be made freely available under the GPL. For borderline cases and special licensing needs, please contact Matthias Buch-Kromann <matthias@buch-kromann.dk>.
 
 The [Danish Society for Language and Literature](http://www.dsl.dk) owns the copyright to the underlying Danish PAROLE corpus, but has agreed to dual-license PAROLE-DK under the  GPL as well so that it can be distributed along with the treebank. The PAROLE-DK corpus, as well as other corpus resources for Danish, can also be downloaded from DSL's website.
 
@@ -30,7 +30,7 @@ The treebanks can be downloaded from the [CDT Google Code repository](http://cod
 
 ## Documentation ##
 
-The currently best description of the treebank is given in Buch-Kromann et al (2009) and Buch-Kromann and Korzen (2010). The relations used in the trebank, including the current annotation status and confusion scores for individual relations, are described in detail in our most recent draft [annotation manual](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/manual/cdt-manual.pdf), a work-in-progress which is undergoing major revisions at the moment. You can download a [zip-file](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/cdt-examples.zip) with samples of annotated texts in PDF and .tag/.atag format. We have also created a [treebank map](http://treebank.dk/map) which can be used to quickly get statistics and samples of the dependency relations used in the current treebank (it may be slightly outdated). Buch-Kromann (2010c) ([pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-mbk-esslli.pdf)) describes the link between the annotations and Discontinuous Grammar, the underlying linguistic theory. The DTAG annotation tool is described in Buch-Kromann (2010b) ([pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-wp-dtag.pdf)) and the [DTAG HOWTO](DTAGHOWTO.md). Finally, you can [browse the treebank sources online](http://code.google.com/p/copenhagen-dependency-treebank/source/browse/#svn/trunk).
+The currently best description of the treebank is given in Buch-Kromann et al (2009) and Buch-Kromann and Korzen (2010). The relations used in the trebank, including the current annotation status and confusion scores for individual relations, are described in detail in our most recent draft [annotation manual](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/manual/cdt-manual.pdf), a work-in-progress which is undergoing major revisions at the moment. You can download a [zip-file](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/cdt-examples.zip) with samples of annotated texts in PDF and .tag/.atag format. We have also created a [treebank map](http://treebank.dk/map) which can be used to quickly get statistics and samples of the dependency relations used in the current treebank (it may be slightly outdated). Buch-Kromann (2010c) ([pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-mbk-esslli.pdf)) describes the link between the annotations and Discontinuous Grammar, the underlying linguistic theory. The DTAG annotation tool is described in Buch-Kromann (2010b) ([pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-wp-dtag.pdf)) and the [DTAG HOWTO](DTAGHOWTO.md). Finally, you can [browse the treebank sources online](http://code.google.com/p/copenhagen-dependency-treebank/source/browse/#svn/trunk).
 
 ## Feedback and bug reports ##
 
@@ -56,24 +56,24 @@ If you use the treebanks in scholarly work, please cite them as follows:
   * **CDT3**: Please cite: Buch-Kromann et al (2009) or Buch-Kromann and Korzen (2010a)
 
 
-Iørn Korzen and Matthias Buch-Kromann, 2011. Anaphoric relations in the Copenhagen Dependency Treebanks. To be presented at Beyond Semantics 2011, DGfS Workshop, Göttingen, February 23-25, 2011. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-beyondsem-anaphora.pdf)
+Iørn Korzen and Matthias Buch-Kromann, 2011. Anaphoric relations in the Copenhagen Dependency Treebanks. To be presented at Beyond Semantics 2011, DGfS Workshop, Göttingen, February 23-25, 2011. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-beyondsem-anaphora.pdf)
 
-Matthias Buch-Kromann, Daniel Hardt, and Iørn Korzen, 2011. Syntax-centered and semantics-centered views of discourse. Can they be reconciled? To be presented at Beyond Semantics 2011, DGfS Workshop, Göttingen, February 23-25, 2011. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-beyondsem-discourse.pdf)
+Matthias Buch-Kromann, Daniel Hardt, and Iørn Korzen, 2011. Syntax-centered and semantics-centered views of discourse. Can they be reconciled? To be presented at Beyond Semantics 2011, DGfS Workshop, Göttingen, February 23-25, 2011. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-beyondsem-discourse.pdf)
 
 Matthias Buch-Kromann, Morten Gylling-Jørgensen, Lotte Jelsbech Knudsen, Iørn Korzen, and
 Henrik Høeg Müller, 2010. _The inventory of linguistic relations used in the
-Copenhagen Dependency Treebanks._ Center for Research and Innovation in Translation and Translation Technology, Copenhagen Business School. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/manual/cdt-manual.pdf)
+Copenhagen Dependency Treebanks._ Center for Research and Innovation in Translation and Translation Technology, Copenhagen Business School. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/manual/cdt-manual.pdf)
 
-Matthias Buch-Kromann, 2010c. Open challenges in treebanking: some thoughts based on the Copenhagen Dependency Treebanks. Invited paper at the Annotation and Exploitation of Parallel Corpora Workshop, Tartu, December 1-2, 2010. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-aepc-mbk.pdf)
+Matthias Buch-Kromann, 2010c. Open challenges in treebanking: some thoughts based on the Copenhagen Dependency Treebanks. Invited paper at the Annotation and Exploitation of Parallel Corpora Workshop, Tartu, December 1-2, 2010. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-aepc-mbk.pdf)
 
 Matthias Buch-Kromann, 2010b. Dependency grammar for computational linguists.
-Course notes for ESSLLI 2010 in Copenhagen. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-mbk-esslli.pdf)
+Course notes for ESSLLI 2010 in Copenhagen. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-mbk-esslli.pdf)
 
-Matthias Buch-Kromann, 2010a. The DTAG treebank tool. Annotating and querying treebanks and parallel treebanks. Working paper. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-wp-dtag.pdf)
+Matthias Buch-Kromann, 2010a. The DTAG treebank tool. Annotating and querying treebanks and parallel treebanks. Working paper. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-wp-dtag.pdf)
 
-Matthias Buch-Kromann and Iørn Korzen, 2010. _The unified annotation of syntax and discourse in the Copenhagen Dependency Treebanks_. In Proc. of Linguistic Annotation Workshop, ACL 2010, Uppsala. [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-law-short-mbk-ik.pdf) [poster](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2010-law-poster-mbk-ik.pdf)
+Matthias Buch-Kromann and Iørn Korzen, 2010. _The unified annotation of syntax and discourse in the Copenhagen Dependency Treebanks_. In Proc. of Linguistic Annotation Workshop, ACL 2010, Uppsala. [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-law-short-mbk-ik.pdf) [poster](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-law-poster-mbk-ik.pdf)
 
-Matthias Buch-Kromann, Iørn Korzen, and Henrik Høeg Müller, 2009. Uncovering the 'lost' structure of translations with parallel treebanks. In special issue of Copenhagen Studies of Language, vol. 38, pp. 199-224: Fabio Alves, Susanne Göpferich, and Inger Mees (eds.). _Methodology, Technology and Innovation in Translation Process Research._ [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/2009-csl-cdt.pdf)
+Matthias Buch-Kromann, Iørn Korzen, and Henrik Høeg Müller, 2009. Uncovering the 'lost' structure of translations with parallel treebanks. In special issue of Copenhagen Studies of Language, vol. 38, pp. 199-224: Fabio Alves, Susanne Göpferich, and Inger Mees (eds.). _Methodology, Technology and Innovation in Translation Process Research._ [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2009-csl-cdt.pdf)
 
 Matthias Buch-Kromann, 2009. _Discontinuous Grammar. A dependency-based model of human parsing and language learning._ VDM Verlag. Republication of Buch-Kromann (2006).[link](http://www.amazon.co.uk/Discontinuous-Grammar-dependency-based-language-learning/dp/3639172817/ref=sr_1_1?ie=UTF8&s=books&qid=1267188603&sr=8-1)
 
@@ -86,6 +86,6 @@ Matthias Buch-Kromann, 2006. _Discontinuous Grammar. A dependency-based model of
 Matthias Trautner Kromann, 2003. _The Danish Dependency Treebank and the DTAG treebank tool._ In Proceedings of the Second Workshop on Treebanks and Linguistic Theories (TLT 2003), 14-15 November, Växjö.  pp. 217-220. [pdf](http://www.buch-kromann.dk/matthias/files/030730-tlt-norfa.pdf)
 
 Britt Keson, 2000a. _Vejledning til det danske morfosyntaktisk taggede
-PAROLE-korpus_. Technical report, Det Danske Sprog- og Litteraturselskab (DSL). [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/paroledoc_dk.pdf)
+PAROLE-korpus_. Technical report, Det Danske Sprog- og Litteraturselskab (DSL). [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/paroledoc_dk.pdf)
 
-Britt Keson, 2000b. _The Danish Morphosyntactically Tagged PAROLE Corpus_. English summary of Keson (2000a), Det Danske Sprog- og Litteraturselskab (DSL). [pdf](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/docs/paroledoc_en.pdf)
+Britt Keson, 2000b. _The Danish Morphosyntactically Tagged PAROLE Corpus_. English summary of Keson (2000a), Det Danske Sprog- og Litteraturselskab (DSL). [pdf](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/paroledoc_en.pdf)

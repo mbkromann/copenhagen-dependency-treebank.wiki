@@ -9,11 +9,15 @@
 
 > Here are some examples of analysis:[[BR](BR.md)] Examples of modo:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine68.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine68.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine69.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine69.png)
+
+&nbsp;&nbsp; ![stine68.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine68.png) 
+&nbsp;&nbsp; ![stine69.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine69.png)
 
 > Examples of mods:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine70.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine70.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine71.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine71.png)
+
+&nbsp;&nbsp; ![stine70.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine70.png) 
+&nbsp;&nbsp; ![stine71.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine71.png)
 
 **Modp**[[BR](BR.md)] Another sub-category to the class of modifiers are parenthetical modifiers (modp). Some examples follow here:
 

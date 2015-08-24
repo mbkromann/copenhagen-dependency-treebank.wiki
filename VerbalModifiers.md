@@ -2,7 +2,7 @@
 
 ### Modifiers ###
 
-Most verbal modifiers are annotated as mod (the three exceptions to this are [relative clauses](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/#relatives), [vocatives](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/#vocatives), and [external topics](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/#xtop)). The modifers tagged as mod include:
+Most verbal modifiers are annotated as mod (the three exceptions to this are [relative clauses](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/#relatives), [vocatives](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/#vocatives), and [external topics](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/#xtop)). The modifers tagged as mod include:
 
   * **locative and temporal expressions**: mandag, i haven, tidligt, altid, aldrig, mens vi venter, efter de gik, imens, ofte, da vi kom hjem, allerede, nu, inden det bliver mørkt, her, længe, hidtil, når, på femte år
   * **manner adverbials**: med tryk på, langsomt, aggressivt, godt(?), hvordan
@@ -21,7 +21,8 @@ In some cases it is not clear from the syntax which element the modifier modifie
 
 When several modifiers follow each other and they are more tied to each other than to the verb, the first modifier should be made the head of the entire modifying phrase:
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine82.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine82.png)
+
+&nbsp;&nbsp; ![stine82.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine82.png)
 
 
 #### See also ####

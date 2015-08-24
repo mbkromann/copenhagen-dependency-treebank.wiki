@@ -7,7 +7,8 @@ We use the label part for verbal particles. These are adverbs or prepositions wi
   * De gik sagen **igennem**.
   * Giften slog hunden **ihjel**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/particle-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/particle-02.png)
+
+&nbsp;&nbsp; ![particle-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/particle-02.png)
 
 The particle is obligatory, in the sense that leaving it out or exchanging it for a regular prepositional phrase results in a different semantics of the verb:
 

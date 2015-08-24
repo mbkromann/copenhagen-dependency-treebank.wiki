@@ -4,7 +4,10 @@
 
 Progressive aspect is expressed syntactically, either by coordination (analyzed as standard coordination) or by "være" plus prepositional construction (analyzed as a predicative):
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/progressive-02.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/progressive-02.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/progressive-01.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/progressive-01.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/progressive-03.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/progressive-03.png)
+
+&nbsp;&nbsp; ![progressive-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/progressive-02.png) 
+&nbsp;&nbsp; ![progressive-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/progressive-01.png) 
+&nbsp;&nbsp; ![progressive-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/progressive-03.png)
 
 Alternatively, the preposition can be analyzed as a pobj to "være". The fact that we analyze other prepositional complements to copula verbs as pred, speaks in favor of the pred analysis. On the other hand, this is a construction where "være" would be said to be be used as an auxiliary verb, under theories that make such a distinction, whereas in predicative constructions "være" is used a main verb.
 

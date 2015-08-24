@@ -2,7 +2,9 @@
 
 Clefts are analysed as copula clauses, where the relative clause is an extraposed dependent of the subject (below left). This analysis is supported by the fact that exactly this dependency structure found without extraposition (below right). These correspond to wh-clefts in English, also known as pseudo-clefts.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-08.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-08.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-09.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/copula-09.png)
+
+&nbsp;&nbsp; ![copula-08.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-08.png) 
+&nbsp;&nbsp; ![copula-09.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-09.png)
 
   * Det var pænt af ham at komme.
   * Det var pænt af ham at han kom.
