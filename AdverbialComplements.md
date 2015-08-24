@@ -11,9 +11,13 @@ The label "avobj" applies to all adverbials analysed as complements (i. e. not d
   * De dukker aldrig **op** til tiden.
   * Vi har god tid til at tænke tingene **igennem**.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine26.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine26.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine27.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine27.png)
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine28.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine28.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine29.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine29.png)
+&nbsp;&nbsp; ![stine26.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine26.png) 
+&nbsp;&nbsp; ![stine27.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine27.png)
+
+
+&nbsp;&nbsp; ![stine28.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine28.png) 
+&nbsp;&nbsp; ![stine29.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine29.png)
 
 > The following principles can help distinguish adverbial objects from particles:
 
@@ -35,7 +39,10 @@ Lobj (locative-directional object) and tobj (time-indicating object) should be u
   * Min datter bor stadig **hjemme**.
   * De unge rejser **ud** i verden.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine30.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine30.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine31.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine31.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine32.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine32.png)
+
+&nbsp;&nbsp; ![stine30.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine30.png) 
+&nbsp;&nbsp; ![stine31.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine31.png) 
+&nbsp;&nbsp; ![stine32.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine32.png)
 
 **Time-indicating:**
 
@@ -43,7 +50,10 @@ Lobj (locative-directional object) and tobj (time-indicating object) should be u
   * Bogen udkommer **på** mandag.
   * Forestillingen varede **3** timer.
 
-![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine33.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine33.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine34.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine34.png) ![http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine35.png](http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/figs/stine35.png)
+
+&nbsp;&nbsp; ![stine33.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine33.png) 
+&nbsp;&nbsp; ![stine34.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine34.png) 
+&nbsp;&nbsp; ![stine35.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine35.png)
 
 
 #### See also ####
