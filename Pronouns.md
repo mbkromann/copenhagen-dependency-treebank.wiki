@@ -25,23 +25,23 @@ The paradigms of "mange af X" allows definite plural nouns and pronouns, but not
 
 | type | words | comps | adjs | examples |
 |:-----|:------|:------|:-----|:---------|
-| Pi[[BR](BR.md)]A | to tre ... få/færre/færrest mange/flere/flest samtlige samme | Ni,(ud)+af+NPd | -    | to mænd[[BR](BR.md)] flere af alle byens indbyggere[[BR](BR.md)] to mænd ud af hundrede |
-| Pi   | en/et hvilken/hvilket/hvilke hver/hvert nogen/noget/nogle anden (tagged PI)/andet/andre | NPi,(ud)+af+NPd | -    | hvilke nogle bøger[[BR](BR.md)] hvert et hus[[BR](BR.md)] hver af alle disse bøger[[BR](BR.md)] en to-tre rækker kartofler |
-| Pi   | sådan/sådant/sådanne | NPi   | -    | sådanne huse[[BR](BR.md)] sådan et hus[[BR](BR.md)] sådan nogle huse |
+| Pi[[BR](BR)]A | to tre ... få/færre/færrest mange/flere/flest samtlige samme | Ni,(ud)+af+NPd | -    | to mænd[[BR](BR.md)] flere af alle byens indbyggere[[BR](BR.md)] to mænd ud af hundrede |
+| Pi   | en/et hvilken/hvilket/hvilke hver/hvert nogen/noget/nogle anden (tagged PI)/andet/andre | NPi,(ud)+af+NPd | -    | hvilke nogle bøger[[BR](BR)] hvert et hus[[BR](BR.md)] hver af alle disse bøger[[BR](BR.md)] en to-tre rækker kartofler |
+| Pi   | sådan/sådant/sådanne | NPi   | -    | sådanne huse[[BR](BR)] sådan et hus[[BR](BR.md)] sådan nogle huse |
 | Pd   | hvad  | for+NPi | -    | hvad for bog/nogle bøger |
-| Pd   | enhver/ethvert ingen/intet den/det denne/dette : de disse | Ni,af+NPd | -    | ethvert hus[[BR](BR.md)] disse [få] mænd][[BR](BR.md)] de af vore forældre der...[[BR](BR.md)] |
-| Pd   | al/alt/alle begge | NP    | -    | al den peber[[BR](BR.md)] alle dem[[BR](BR.md)] alle disse dygtige cellister[[BR](BR.md)] begge hendes børn[[BR](BR.md)] alle cellisterne[[BR](BR.md)] |
+| Pd   | enhver/ethvert ingen/intet den/det denne/dette : de disse | Ni,af+NPd | -    | ethvert hus[[BR](BR)] disse [få] mænd][[BR](BR.md)] de af vore forældre der...[[BR](BR.md)] |
+| Pd   | al/alt/alle begge | NP    | -    | al den peber[[BR](BR)] alle dem[[BR](BR.md)] alle disse dygtige cellister[[BR](BR.md)] begge hendes børn[[BR](BR.md)] alle cellisterne[[BR](BR.md)] |
 | Pd   | meget/mere/mest lidt/mindre/mindst | NPm,af+NP | -    | alt sand |
 | Pd   | hvem  | af+NPd | -    | hvem af alle disse drenge |
-| Pd   | jeg mig du dig : vi os I jer | Nci   | -    | jeg arme menneske[[BR](BR.md)] vi to bagere |
+| Pd   | jeg mig du dig : vi os I jer | Nci   | -    | jeg arme menneske[[BR](BR)] vi to bagere |
 | Pd   | ham hende | Nsd   | -    | ham smeden |
-| Pd   | hvis min/mit din/dit hans hendes dens dets ens Deres vor/vort 's : mine dine hans hendes dens dets ens Deres vore/vores jeres deres 's | Ni    | -    | mit hus[[BR](BR.md)] mine huse |
+| Pd   | hvis min/mit din/dit hans hendes dens dets ens Deres vor/vort 's : mine dine hans hendes dens dets ens Deres vore/vores jeres deres 's | Ni    | -    | mit hus[[BR](BR)] mine huse |
 | Pd   | man alting nogenting ingenting han hun dem De Dem |       | -    |          |
 | Pd   | som der |       | -    |          |
 | Pd   | sig hinanden |       | -    |          |
-| A    | hele  | Npi|NPsd | card noun | hele kager[[BR](BR.md)] hele den store kage[[BR](BR.md)] [[hele](hele.md) to] kager |
+| A    | hele  | Npi|NPsd | card noun | hele kager[[BR](BR)] hele den store kage[[BR](BR.md)] [[hele](hele.md) to] kager |
 | A    | færreste fleste |       | NPp  |
-| A    | al hel/helt megen | Nmi   | card | hel peber[[BR](BR.md)] ?al den peber |
+| A    | al hel/helt megen | Nmi   | card | hel peber[[BR](BR)] ?al den peber |
 | adverb? | selv  |       | noun verb | fanden selv har sagt det |
 | ModA | hvor  | A+pos | -    | hvor lidt|meget|godt |
 | ModV | hvordan hvornår hvorfor hvorved hvorpå |       | -    |

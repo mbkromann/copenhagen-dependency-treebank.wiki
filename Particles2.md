@@ -8,7 +8,7 @@
 
 &nbsp;&nbsp; ![particle-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/particle-01.png)
 
-  * De gik sagen igennem [gennemgik sagen](de.md)
+  * De gik sagen igennem [gennemgik sagen](de)
   * De spiste med
   * Han hørte efter
 

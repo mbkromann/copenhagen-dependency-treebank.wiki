@@ -22,7 +22,7 @@ particles are separable prefixes, which together with the verb form a synonymous
 
   * skrive under ~ underskrive
   * give op ~ opgive
-  * melde sig til ~ tilmelde sig ["til" might be a 'pobj', since it can occur with a 'nobj' "melde sig til kurset"](though.md)
+  * melde sig til ~ tilmelde sig ["til" might be a 'pobj', since it can occur with a 'nobj' "melde sig til kurset"](though)
 
 The following principles can help distinguish particles from adverbial objects (avobj) and prepositional objects (pobj):
 

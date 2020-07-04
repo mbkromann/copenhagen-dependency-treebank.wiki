@@ -2,10 +2,10 @@
 
 Passivization converts the subject of an active verb into an "af"-complement (tagged as pobj), and converts either a direct object, an indirect object, or (more limited) the nominal object of a prepositional object into a new subject (subj). Passivization can be expressed morphologically (verb stem + -"s") or syntactically ("blive" + past participle).
 
-  * Sagen **undersøges** af politiet. [-&gt; subj](dobj.md)
-  * Sagen **bliver undersøgt** af politiet. [-&gt; subj](dobj.md)
-  * Peter **blev givet** en stor gave. [-&gt; subj](iobj.md)
-  * Sagen **bliver set** på af politiet. [of pobj -&gt; subj](nobj.md)
+  * Sagen **undersøges** af politiet. [-&gt; subj](dobj)
+  * Sagen **bliver undersøgt** af politiet. [-&gt; subj](dobj)
+  * Peter **blev givet** en stor gave. [-&gt; subj](iobj)
+  * Sagen **bliver set** på af politiet. [of pobj -&gt; subj](nobj)
 
 
 &nbsp;&nbsp; ![passive-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/passive-01.png) 

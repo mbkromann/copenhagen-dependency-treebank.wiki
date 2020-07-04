@@ -24,7 +24,7 @@ The adjectival modifier "nok" ("enough") may take the following prepositional ob
   * nok en mand kom ind i stuen
   * "mad nok til at stille sulten"
   * "nok ikke"
-  * "[er](det.md) ikke nok med at ..."
+  * "[er](det) ikke nok med at ..."
 
 prepositional object "til", which in turn may take a nominal or finite or infinitive verbal object.
 

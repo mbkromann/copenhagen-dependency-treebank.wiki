@@ -14,7 +14,7 @@ These constructions can be analyzed in at least two ways. One is to assume that 
 
 Another possibility is to assume that e-inflected adjectives may typeshift to become nouns, in which case they will posit a phonetically empty pronoun corresponding to the elided noun in the other construction. Syntactically, the adjective is then the head of the construction, although the phonetically empty noun is the semantic head. In this way, we avoid the assumption that the noun phrase is headed by a phonetically empty constituent, which makes parsing a lot easier.
 
-> A: Hvad er forskellen på billige og dyre løsninger?[[BR](BR.md)] B: Dyre løsninger har en god holdbarhed, mens billige ofte er uholdbare.[[BR](BR.md)] B': Dyre løsninger har en god holdbarhed. Billige er derimod ofte uholdbare.
+> A: Hvad er forskellen på billige og dyre løsninger?[[BR](BR)] B: Dyre løsninger har en god holdbarhed, mens billige ofte er uholdbare.[[BR](BR.md)] B': Dyre løsninger har en god holdbarhed. Billige er derimod ofte uholdbare.
 
 
 #### See also ####

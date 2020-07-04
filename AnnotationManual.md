@@ -4,11 +4,11 @@
 
 ### Annotation guide ###
 
-**[Matthias T. Kromann](http://copenhagen-dependency-treebank.googlecode.com/svn/)[[BR](BR.md)][Department of Computational Linguistics](http://www.id.cbs.dk)[[BR](BR.md)][Copenhagen Business School](http://www.cbs.dk)[[BR](BR.md)] (project coordinator, main author)**
+**[Matthias T. Kromann](https://github.com/mbkromann/copenhagen-dependency-treebank/svn/)[[BR](BR)][Department of Computational Linguistics](http://www.id.cbs.dk)[[BR](BR.md)][Copenhagen Business School](http://www.cbs.dk)[[BR](BR.md)] (project coordinator, main author)**
 
-**[Line Mikkelsen](http://people.ucsc.edu/~lmikkels)[[BR](BR.md)][Department of Linguistics](http://ling.ucsc.edu)[[BR](BR.md)][University of California, Santa Cruz](http://www.ucsc.edu)[[BR](BR.md)] (research assistant)**
+**[Line Mikkelsen](http://people.ucsc.edu/~lmikkels)[[BR](BR)][Department of Linguistics](http://ling.ucsc.edu)[[BR](BR.md)][University of California, Santa Cruz](http://www.ucsc.edu)[[BR](BR.md)] (research assistant)**
 
-**[Stine Kern Lynge](http://www.id.cbs.dk/~stine)[[BR](BR.md)][Department of Computational Linguistics](http://www.id.cbs.dk)[[BR](BR.md)][Copenhagen Business School](http://www.cbs.dk)[[BR](BR.md)] (research assistant)**
+**[Stine Kern Lynge](http://www.id.cbs.dk/~stine)[[BR](BR)][Department of Computational Linguistics](http://www.id.cbs.dk)[[BR](BR.md)][Copenhagen Business School](http://www.cbs.dk)[[BR](BR.md)] (research assistant)**
 
 ### Purpose ###
 
@@ -17,7 +17,7 @@ This annotation guide describes the principles behind the syntactic analyses of 
   * to enable linguists to search for particular syntactic constructions in Danish (eg, topicalized objects, verbs with a particular valency frame, discontinuities, passives, expletives), and categorize the search results according to syntactic criteria;
   * to act as a computational linguistics resource for statistical parsing, grammar development, term extraction, semantic analysis, discourse parsing, etc;
   * to obtain a comprehensive understanding of syntactic constructions in Danish and their frequency;
-  * to specify a syntactic analysis of Danish within the dependency-based syntax formalism "[Discontinuous Grammar](http://copenhagen-dependency-treebank.googlecode.com/svn/dg)".
+  * to specify a syntactic analysis of Danish within the dependency-based syntax formalism "[Discontinuous Grammar](https://github.com/mbkromann/copenhagen-dependency-treebank/svn/dg)".
 
 The quality of a treebank depends mostly on the quality of the underlying syntactic analyses. Therefore it is vital that:
 

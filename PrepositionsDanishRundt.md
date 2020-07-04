@@ -28,4 +28,4 @@ The reasons for choosing a different analysis for the locational and time-indica
 #### See also ####
 
 
-[Danish prepositions](PrepositionsDanish.md)
+[Danish prepositions](PrepositionsDanish)

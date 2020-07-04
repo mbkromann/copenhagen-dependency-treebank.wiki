@@ -26,11 +26,11 @@ Usually "med" is analysed as mod to the verb, but fixed expressions are exceptio
     * "være med til": "til" is pobj to "med".
   * **gå med**:
     * "gå med nogen", "gå med i byen": "med" mod to "gå"
-    * "gå med hunden", "gå med [beklædning]", "det går [phrase](adjectiv.md) med noget", "[tiden](tiden.md) går med noget": "med pobj to "gå"
+    * "gå med hunden", "gå med [beklædning]", "det går [phrase](adjectiv) med noget", "[tiden](tiden.md) går med noget": "med pobj to "gå"
     * "gå med til noget" ("accept"): "med" pobj to "gå", "til" pobj to "med"
   * **komme med**:
     * "komme med et sted hen": "med" mod to "komme"
-    * "komme med et udspil", "komme med [phrase](adjectiv.md) ud af det med nogen": "med" pobj to "komme"
+    * "komme med et udspil", "komme med [phrase](adjectiv) ud af det med nogen": "med" pobj to "komme"
   * **følge med**:
     * "følge med (nogen)": "med" mod to "følge"; "med" can be analysed as part, only if "med" cannot take an object in the particular construction
     * "følge noget op med noget andet": "med" pobj to "følge"
@@ -55,7 +55,7 @@ To distinguish prepositional complements from prepositional modifiers, we use th
     * Han ventede **på dem/??i dem** (pobj)
     * Han ventede **på stationen/i gården** (mod)
   * **linear order**: Prepositional complements tend to precede prepositional modifiers:
-    * Han venter på dem på stationen.[[BR](BR.md)] --&gt; ??Han venter på stationen på dem. ("på dem" is pobj, "på stationen" is mod)  This really is only a tendency and cannot at all be used as an analysing guideline: Search in our tagged corpus reveals that a search for the construction verb + prepositional modifier + prepositional complement comes out with about 50 examples. A search for the construction verb + prepositional complement + prepositional modifier comes out with about 120 examples. The complement + modifier word order is clearly more frequent, but the word order modifier + complement is on the other hand quite common.
+    * Han venter på dem på stationen.[[BR](BR)] --&gt; ??Han venter på stationen på dem. ("på dem" is pobj, "på stationen" is mod)  This really is only a tendency and cannot at all be used as an analysing guideline: Search in our tagged corpus reveals that a search for the construction verb + prepositional modifier + prepositional complement comes out with about 50 examples. A search for the construction verb + prepositional complement + prepositional modifier comes out with about 120 examples. The complement + modifier word order is clearly more frequent, but the word order modifier + complement is on the other hand quite common.
 
 
 #### See also ####

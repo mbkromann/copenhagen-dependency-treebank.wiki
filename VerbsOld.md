@@ -7,7 +7,7 @@
 &nbsp;&nbsp; ![inf-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/inf-02.png) 
 &nbsp;&nbsp; ![subject-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/subject-02.png)
 
-Verbal complements of a modal or auxiliary verb share the subject via a [subj](subj.md) filler:
+Verbal complements of a modal or auxiliary verb share the subject via a [subj](subj) filler:
 
 
 &nbsp;&nbsp; ![inf-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/inf-01.png) 
@@ -25,7 +25,7 @@ Verbal complements of a modal or auxiliary verb share the subject via a [subj](s
 &nbsp;&nbsp; ![val-05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-05.png) 
 &nbsp;&nbsp; ![expl-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-03.png)
 
-Complements of the finite verb share the expletive subject via a [expl](expl.md) filler.
+Complements of the finite verb share the expletive subject via a [expl](expl) filler.
 
 
 &nbsp;&nbsp; ![expl-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/expl-01.png) 
@@ -38,7 +38,7 @@ Complements of the finite verb share the expletive subject via a [expl](expl.md)
 &nbsp;&nbsp; ![val-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/val-03.png) 
 &nbsp;&nbsp; ![dobj-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-01.png)
 
-Note that dobj is also used for complements headed by "at", consistent with our analysis of "at" as a pronoun that takes a verbal complement. The lexical entry of the governing verb specifices that its dobj must be headed by "at". [RAISING AND CONTROL](SEE.md)
+Note that dobj is also used for complements headed by "at", consistent with our analysis of "at" as a pronoun that takes a verbal complement. The lexical entry of the governing verb specifices that its dobj must be headed by "at". [RAISING AND CONTROL](SEE)
 
 
 &nbsp;&nbsp; ![dobj-02.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/dobj-02.png) 
@@ -84,7 +84,7 @@ Past participles occur as vobj of auxiliary verbs, including the passive auxilia
 &nbsp;&nbsp; ![copula-10.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/copula-10.png) 
 &nbsp;&nbsp; ![pred-03.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/pred-03.png)
 
-As the examples show, a predicative complement can be (headed by) an adjective, noun, preposition, or adverb. [ABOUT VERBAL FORMS LIKE 'DOMINERENDE' IN 'HAN ER DOMINERENDE'?](WHAT.md)
+As the examples show, a predicative complement can be (headed by) an adjective, noun, preposition, or adverb. [ABOUT VERBAL FORMS LIKE 'DOMINERENDE' IN 'HAN ER DOMINERENDE'?](WHAT)
 
 Note that unmodified nominal complements that describe the subjects profession, education, or role appear without a determiner:
 
@@ -110,7 +110,7 @@ and as the predicative complement of a verb like "finde":
 
 &nbsp;&nbsp; ![particle-01.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/particle-01.png)
 
-  * De gik sagen igennem [gennemgik sagen](de.md)
+  * De gik sagen igennem [gennemgik sagen](de)
   * De spiste med
   * Han hørte efter
 
@@ -190,7 +190,7 @@ The vocative must be placed either at the beginning or the end of the sentence. 
   * Vil du/I godt lukke den dør, Marie?
   * Marie, jeg lukker døren nu.
   * Jeg lukker døren nu, Marie.
-  * Vil du [Marie](Marie.md) være så venlig [Marie](Marie.md) at lukke den dør nu [Marie](Marie.md)?
+  * Vil du [Marie](Marie) være så venlig [Marie](Marie.md) at lukke den dør nu [Marie](Marie.md)?
   * Far/søde/elskede/min søde, vil du komme med kaffen?
   * Vil du komme med kaffen, far/søde/elskede/min søde?
   * Mænd/**drengene/fremmede

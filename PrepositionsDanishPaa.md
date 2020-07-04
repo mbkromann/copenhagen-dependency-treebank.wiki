@@ -37,4 +37,4 @@
 #### See also ####
 
 
-[Danish prepositions](PrepositionsDanish.md)
+[Danish prepositions](PrepositionsDanish)

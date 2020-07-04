@@ -7,7 +7,7 @@ Like in the discussion of "hvor" in "hun ved, hvor svært det kan være" (see th
 
 &nbsp;&nbsp; ![stine06.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine06.png)
 
-For analysis of "så længe + [sentence](sentence.md)", see the paragraph "Relatives" under [Verbs](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/verbs).
+For analysis of "så længe + [sentence](sentence)", see the paragraph "Relatives" under [Verbs](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/verbs).
 
 
 #### See also ####

@@ -3,7 +3,7 @@
 
 ## Sentence detector and tokenizer ##
 
-We have created our own sentence detector and tokenizer [http://copenhagen-dependency-treebank.googlecode.com/svn/trunk/tools/txt2tok](txt2tok.md) (under the same open-source license as the other tools). The tokenizer works quite well for all languages used in the project. You should preferably supply a list of abbreviations for the language. The abbreviation lists that we use are contained in the directory "dict".
+We have created our own sentence detector and tokenizer [https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/tools/txt2tok](txt2tok) (under the same open-source license as the other tools). The tokenizer works quite well for all languages used in the project. You should preferably supply a list of abbreviations for the language. The abbreviation lists that we use are contained in the directory "dict".
 
 ## Part-of-speech taggers ##
 

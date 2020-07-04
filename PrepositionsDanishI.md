@@ -47,4 +47,4 @@ This example presents several difficult, and partly interrelated, analytical cho
 #### See also ####
 
 
-[Danish prepositions](PrepositionsDanish.md)
+[Danish prepositions](PrepositionsDanish)

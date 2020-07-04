@@ -56,4 +56,4 @@ Alternatively, "to minutter" could be analyzed as a (obligatory) modifier to "ov
 #### See also ####
 
 
-[Danish prepositions](PrepositionsDanish.md)
+[Danish prepositions](PrepositionsDanish)

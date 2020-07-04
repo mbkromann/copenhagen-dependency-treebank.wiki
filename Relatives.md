@@ -104,15 +104,15 @@ In the "hvor + AN"-constructions it is difficult whether to consider "hvor" a mo
 
 &nbsp;&nbsp; ![stine05.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/stine05.png)
 
-> The problem with this analysis is, that it conflicts with the understanding of "hvor" as a modifier to "svært" and of "svært" being the head of the predicative frase. We would not like to say that "hvor" is the [pred](pred.md) of "være", and the consequence is that the analysis points out to heads of the frase "hvor svært".
+> The problem with this analysis is, that it conflicts with the understanding of "hvor" as a modifier to "svært" and of "svært" being the head of the predicative frase. We would not like to say that "hvor" is the [pred](pred) of "være", and the consequence is that the analysis points out to heads of the frase "hvor svært".
 
 In German (PJ, "Tysk Grammatik"):
 
   * Es gab Wirtshäuser, die zu betreten den Studenten verboten war. (Böll)
   * Der junge Beisem, dem die Regeln der Bruchrechnung beizubringen ich mich verpflichtet hat. (Böll)
   * Ich weiß nur ein Gesicht, dessen veredelte Wirklichkeit durch mein Einbildungskraft korrigieren zu wollen sündhaft wäre. (Mann)
-  * Die den Sinn des Martyrium leugneten, [die](die.md) gerieten am leichtesten in Verfolgung und Folter.
-  * Du zahlst jetzt [das](das.md), was du getrunken hast.
+  * Die den Sinn des Martyrium leugneten, [die](die) gerieten am leichtesten in Verfolgung und Folter.
+  * Du zahlst jetzt [das](das), was du getrunken hast.
   * Wem Gott Kinder gibt, dem gibt er auch sorgen.
 
 Han spurgte hvem der kom" and "Han spurgte hvem. A class of more problematic examples are listed below:
@@ -135,8 +135,8 @@ These are sometimes called head-less relative clause (with reference to the fact
 
 Independent relatives have the same form as embedded interrogatives, but the two can be distinguished by their semantics, as reflected by the subcategorization properties of their governor:
 
-  * Han spiste {**hvad de havde**} [relative](independent.md)
-  * Han spurgte {**hvad de havde**/**den} [interrogative](embedded.md)**
+  * Han spiste {**hvad de havde**} [relative](independent)
+  * Han spurgte {**hvad de havde**/**den} [interrogative](embedded)**
 
 **Embedded interrogatives.** Interrogatives can occur as dependents to an external governor. Embedded wh-interrogatives are analyzed like relative clauses.
 

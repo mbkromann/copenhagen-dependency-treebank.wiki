@@ -73,7 +73,7 @@ Values can be given as atomic values (numbers or strings enclosed in double quot
   * **`"<string>"`**: the given string as an atomic string value (eg '"hello world!"').
   * **`<number>`**: the given number as an atomic number value (eg '123', '-13.3').
   * **`<node>`**: the node number as a numerical value (eg, '$X').
-  * **`<node>[]`**: the string associated with the node (eg, '$NODE[.md](.md)').
+  * **`<node>[]`**: the string associated with the node (eg, '$NODE[.md]()').
   * **`<node>[<attribute>]`**: the string or number associated with the given feature in the given node (eg, '`$X[msd]`'). The interpretation as string or number depends on the operator that is applied to the value.
   * **`etypes(<node1>, <node2>)`**: a string containing a space-separated list of the relation types associated with the edges to the first node from the second, in alphabetical order.
     * `etypes($X, $Y)`

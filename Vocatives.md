@@ -21,7 +21,7 @@ The vocative must be placed either at the beginning or the end of the sentence. 
   * Vil du/I godt lukke den dør, Marie?
   * Marie, jeg lukker døren nu.
   * Jeg lukker døren nu, Marie.
-  * Vil du [Marie](Marie.md) være så venlig [Marie](Marie.md) at lukke den dør nu [Marie](Marie.md)?
+  * Vil du [Marie](Marie) være så venlig [Marie](Marie.md) at lukke den dør nu [Marie](Marie.md)?
   * Far/søde/elskede/min søde, vil du komme med kaffen?
   * Vil du komme med kaffen, far/søde/elskede/min søde?
   * Mænd/**drengene/fremmede

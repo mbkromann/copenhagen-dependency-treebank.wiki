@@ -7,7 +7,7 @@
 **MED** Occurs with full range of complements.
 
   * PAROLE compounds: med\_hensyn\_til, med\_rette
-  * Special constructions: [+ part + pobj](Verb.md)
+  * Special constructions: [+ part + pobj](Verb)
     * Den skrumper ind **med** 50%.
     * De holdt op **med** at synge.
     * De dirigerede rundt **med** ham.
@@ -17,7 +17,7 @@
     * sammen **med** ham
 > > 
 &nbsp;&nbsp; ![prep-30.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-30.png)
-    * i forbindelse **med** festen [structure as "i stedet for ham"](same.md)
+    * i forbindelse **med** festen [structure as "i stedet for ham"](same)
 > > 
 &nbsp;&nbsp; ![prep-31.png](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/figs/prep-31.png)
   * Adverbial uses (tagged as RG)
@@ -41,4 +41,4 @@
 #### See also ####
 
 
-[Danish prepositions](PrepositionsDanish.md)
+[Danish prepositions](PrepositionsDanish)

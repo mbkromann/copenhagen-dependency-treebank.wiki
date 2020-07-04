@@ -6,7 +6,7 @@ The annotation program DTAG only runs on UNIX machines, and requires Perl, subve
 
 # Download #
 
-To download DTAG, you have to check out the source code with anonymous subversion as described in the [checkout](http://code.google.com/p/copenhagen-dependency-treebank/source/checkout) page.
+To download DTAG, you have to check out the source code with anonymous subversion as described in the [checkout](https://github.com/mbkromann/copenhagen-dependency-treebank/source/checkout) page.
 
 # Installation #
 
