@@ -1,4 +1,4 @@
-﻿== DTAG HOWTO ==
+# DTAG HOWTO #
 
 This document describes how to use DTAG for different tasks. See our [working paper](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/2010-wp-dtag.pdf) for an overview of DTAG, and [DTAG installation HOWTO](DTAGINSTALL) for how to install DTAG.
 
