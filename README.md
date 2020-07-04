@@ -6,17 +6,17 @@ The project hosts the following treebanks:
   * the 95,000 word **Copenhagen Danish-English Dependency Treebank**;
   * work-in-progress with respect to **Copenhagen Dependency Treebanks** for Danish, English, German, Italian, and Spanish.
 
-The treebanks are released to the computational linguistics / natural language processing community under an open-source license (LGPL). For more information about the project, please visit our [CDT](CDT.md) page.
+The treebanks are released to the computational linguistics / natural language processing community under an open-source license (LGPL). For more information about the project, please visit our [CDT](CDT) page.
 
 ## Quick links ##
 
-  * [Overview](CDT.md): description of the treebanks, download, and publications.
-  * [DTAG installation](DTAGINSTALL.md): how to install DTAG on your Linux/UNIX machine
+  * [Overview](CDT): description of the treebanks, download, and publications.
+  * [DTAG installation](DTAGINSTALL): how to install DTAG on your Linux/UNIX machine
   * [Download](https://github.com/mbkromann/copenhagen-dependency-treebank/source/checkout): download via subversion
   * [Manual](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/manual/cdt-manual.pdf): annotation manual with relations, agreement scores and status (auto-generated from [spreadsheet](http://spreadsheets.google.com/ccc?key=0ArjTKYTQS1lWcnNUWGJrX3lZTkxDc3QxYmlqWlRXQ1E&hl=en))
   * [Examples](https://github.com/mbkromann/copenhagen-dependency-treebank/blob/master/docs/cdt-examples.zip): a zip file with examples of annotated texts in PDF and .tag/.atag format.
-  * [DTAG HOWTO](DTAGHOWTO.md): description of the commands in the DTAG tool
-  * [CDT HOWTO](CDTHOWTO.md): description of how to perform common tasks in the CDT project (project-internal)
+  * [DTAG HOWTO](DTAGHOWTO): description of the commands in the DTAG tool
+  * [CDT HOWTO](CDTHOWTO): description of how to perform common tasks in the CDT project (project-internal)
 
 ## Example ##
 
