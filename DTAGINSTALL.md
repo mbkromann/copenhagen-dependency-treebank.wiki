@@ -1,5 +1,9 @@
 # Installation of DTAG #
 
+# Update July 2020 #
+
+WARNING: DTAG depends on a number of Perl libraries that may no longer work. It may not be possible to install DTAG any more. 
+
 # Requirements #
 
 The annotation program DTAG only runs on UNIX machines, and requires Perl, subversion, and the PostScript viewer GV.
